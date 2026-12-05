@@ -208,10 +208,16 @@ body[data-section="follow"] .nav-follow a { background: var(--cobalt); color: #f
 .bar i { display: block; height: 100%; width: 0; background: var(--gold); }
 .front .more { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.3rem 1.4rem; margin-top: 1rem; font-weight: 600; }
 
-.notes .brew { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: 0.9rem; padding-block: 0.9rem; border-bottom: 1px solid var(--hair); }
+/* The home page label's Tasting notes (note_brew). Each quote shows two lines and the
+   panel ends with a link to the episode's full tasting notes (Scott, 2026-12-05: with
+   three brews the full quotes made the label 1180px tall at 1600px wide; two lines
+   brought it to about 810). The whole quote stays in the page for screen readers. */
+.notes .brew { display: grid; grid-template-columns: 4rem minmax(0, 1fr); gap: 0.5rem 0.9rem; padding-block: 0.75rem; border-bottom: 1px solid var(--hair); }
 .notes .brew:first-of-type { padding-top: 0; }
-.notes .brew:last-child { border-bottom: 0; }
-.notes .brew img { width: 5.5rem; height: 5.5rem; object-fit: cover; border-radius: var(--r-photo); }
+.notes .brew:last-of-type { border-bottom: 0; }
+.notes .brew img { width: 4rem; height: 4rem; object-fit: cover; border-radius: var(--r-photo); }
+.notes .brew .quote { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
+.notes .all-notes { margin-top: 0.9rem; font-weight: 600; }
 .notes .bname { font-family: var(--paint); font-weight: 700; text-transform: uppercase; font-size: 1.25rem; line-height: 1.05; text-decoration: none; }
 .notes a.bname:hover { text-decoration: underline; }
 .notes .by { color: var(--ink-soft); }

@@ -169,6 +169,9 @@
     <section class="panel notes">
       <h2>Tasting notes</h2>
       {% for brew in brews %}{% if e.slug in brew.episodes %}{{<note_brew brew={brew} />}}{% endif %}{% endfor %}
+      {# The quotes above show two lines each (fwb.css, .notes .brew .quote); the
+         episode page has them in full. #}
+      <p class="all-notes"><a href="/{{ e.slug }}#tasting">All the tasting notes &rarr;</a></p>
     </section>
   {% endif %}
   <div class="strip specs s2">
