@@ -1,5 +1,65 @@
 [
     {
+        "id": "r4sk1cde3V_dUNnrzeKtr",
+        "name": "Festbier",
+        "brewery": "Reuben's Brews",
+        "image": "REUBENSBREWSFestbier20261205",
+        "description": "A seasonal Festbier from Reuben's Lager Series: the lighter, more drinkable style poured at today's Munich Oktoberfest rather than a M\u00e4rzen. Pilsner, Vienna and Munich malts with Magnum and Saaz hops; 5.8%, 18 IBU.",
+        "type": "beer",
+        "sortOrder": "0",
+        "episodes": [
+            "111"
+        ],
+        "url": "https://reubensbrews.com/beer/festbier/",
+        "rating": [
+            {
+                "host": "Scott",
+                "vote": "thumbs-up",
+                "description": "This is definitely a Festbier. Actually, this is a really good lager. This is nice and smooth. It's got a hint of spice, which I didn't expect. I expected it just to be really plain. I like it."
+            }
+        ]
+    },
+    {
+        "id": "V6E2vZkmwz3YI6A9HMVs1",
+        "name": "Barrel-Aged Imperial Pumpkin Porter",
+        "brewery": "Epic Brewing",
+        "image": "EPICBREWINGBarrelAgedImperialPumpkinPorter20261205",
+        "description": "Epic's Imperial Pumpkin Porter, brewed with pumpkin puree, Madagascar vanilla and pumpkin-pie spices, then aged in hand-selected whiskey barrels for caramel and toasted oak. A fall seasonal, 8 to 10% depending on the year.",
+        "type": "beer",
+        "sortOrder": "0",
+        "episodes": [
+            "111"
+        ],
+        "url": "https://www.epicbrewing.com/barrel-aged-imperial-pumpkin-porter",
+        "rating": [
+            {
+                "host": "Keith",
+                "vote": "thumbs-up",
+                "description": "It tastes like it's a really good porter, and then it has some pumpkin added to it. Usually porters are not my first or second choice when I'm choosing a beer, but this one's very nice. It was delightful."
+            }
+        ]
+    },
+    {
+        "id": "lOCK25j_WtDe5PewHtmMH",
+        "name": "Nikolaus",
+        "brewery": "Zoiglhaus Brewing Company",
+        "image": "ZOIGLHAUSBREWINGCOMPANYNikolaus20261205",
+        "description": "Zoiglhaus's seasonal winter warmer ale from Portland, Oregon, in 12 oz cans: 7.0% and 42 IBU, per the can.",
+        "type": "beer",
+        "sortOrder": "0",
+        "episodes": [
+            "111"
+        ],
+        "url": "https://www.zoiglhaus.com/",
+        "rating": [
+            {
+                "host": "Scott",
+                "vote": "thumbs-up",
+                "description": "This is spicy. I like this. This has a little bit of flavor to it. I'm digging it. This is a good winter ale. This is one of the better winter ales I've had. Smells good, tastes good."
+            }
+        ]
+    },
+    {
         "id": "i21D5gKDpmZZqpSo1PLaV",
         "name": "Wet Coast Cream Ale",
         "brewery": "Wet Coast Brewing Company",
